@@ -35,6 +35,10 @@ ul {
     list-style: none; /* quita puntos de las listas*/
 
 }
+a {
+    color: var(--color-text);
+    text-decoration: none; /*quita el subrayado*/
+}
 
 /*HEADER*/
 header { /*en el celular queda arriba y el menu debajo (column)*/
@@ -108,4 +112,101 @@ button {
 }
 button:hover {
     opacity: 0.85;
+}
+
+/*nostrs*/
+#about img {
+    border-radius: var(--radius-card); /*esquinas redondeadas*/
+    margin-bottom: 24px;
+
+}
+
+#about a {
+    color: var(--color-accent);
+    font-weight: 600;
+
+}
+
+/*servicios*/
+#services ul {
+    display: grid; /*cuadricula*/
+    gap: 24px;
+}
+#services h3 {
+    color: var(--color-accent);
+
+}
+
+/* preguntas*/
+details { /*pregunta que se abre y cierra*/
+    border-bottom: 1px solid var(--color-muted); /*linea abajo*/
+    padding: 16px 0;
+    margin-bottom: 16px;
+
+}
+summary {
+    cursor: pointer;
+    font-weight: 600;
+
+}
+
+/*testimonios*/
+article { /*tarjeta*/
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+    padding: 24px;
+    margin-bottom: 16px;
+
+}
+article img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%; /*circulo*/
+    object-fit: cover; /*no se deforma*/
+    margin-bottom: 16px;
+}
+
+#testimonials > a { /*indicadores del carrusel*/
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px; /*centra vertical*/
+    text-align: center; /*centra horizontal*/
+    border-radius: 50%;
+    background-color: var(--color-surface);
+}
+
+#testimonials > a:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+
+}
+
+/*footer*/
+footer {
+    background-color: var(--color-footer);
+    padding: 32px 24px;
+    text-align: center;
+
+}
+footer nav {
+    display: flex;
+    flex-wrap: wrap; /*si no cabe baja*/
+    justify-content: center;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+/*pc: si la pantalla mide 768px o mas*/
+@media (min-width: 768px) {
+    header {
+        flex-direction: row; /*logo y menu en la misma fila*/
+        justify-content: space-between;
+    }
+    form {
+        flex-direction: row; /*correo y boton lado a lado*/
+    }
+    #services ul {
+        grid-template-columns: repeat(3, 1fr); /*3 columnas iguales*/
+    }
 }
