@@ -1,0 +1,111 @@
+/*base*/
+
+:root {
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+  --radius-pill: 999px;
+  --radius-card: 24px;
+}
+/* estilos generales*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: "inter", sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+img {
+    max-width: 100%; /*evita que se salga los bordes del celular*/
+    display: block; /* caja normal*/
+}
+ul {
+    list-style: none; /* quita puntos de las listas*/
+
+}
+
+/*HEADER*/
+header { /*en el celular queda arriba y el menu debajo (column)*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+}
+header > a { /*solo logo*/ 
+    font-size: 24px; /*tamaño*/ 
+    font-weight: 700; /*grosor*/
+}
+nav ul { /*enlaces*/
+    display: flex; /*una direccion */ 
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+
+}
+
+nav a:hover {
+    color: var(--color-accent)
+
+}
+
+section {
+    padding: 48px 24px; /* arriba y abajo el primer valor*/ /*izquierda derecha el segundo*/
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 16px; /*solo necesitamos separar lo que viene de abajo*/
+}
+h1 span {
+    color: var(--color-accent);
+}
+h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+
+}
+section p {
+    color: var(--color-muted);
+    margin-bottom: 16px /*espacio individual*/
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px ; /*espacio entre todos los hijos*/ 
+}
+input {
+    padding: 12px 20px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--color-muted);
+    font-family: inherit;
+}
+input:user-invalid{
+    border: 2px solid var(--color-error);
+}
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer; /*cuando se pasa por encima sale la manito*/ 
+}
+button:hover {
+    opacity: 0.85;
+}
