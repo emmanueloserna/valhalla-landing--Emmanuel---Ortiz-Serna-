@@ -35,6 +35,10 @@ ul {
     list-style: none; /* quita puntos de las listas*/
 
 }
+a {
+    color: var(--color-text);
+    text-decoration: none; /*quita el subrayado*/
+}
 
 /*HEADER*/
 header { /*en el celular queda arriba y el menu debajo (column)*/
@@ -191,4 +195,18 @@ footer nav {
     justify-content: center;
     gap: 16px;
     margin-top: 16px;
+}
+
+/*pc: si la pantalla mide 768px o mas*/
+@media (min-width: 768px) {
+    header {
+        flex-direction: row; /*logo y menu en la misma fila*/
+        justify-content: space-between;
+    }
+    form {
+        flex-direction: row; /*correo y boton lado a lado*/
+    }
+    #services ul {
+        grid-template-columns: repeat(3, 1fr); /*3 columnas iguales*/
+    }
 }
